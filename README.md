@@ -43,7 +43,7 @@ It is designed for **Paper and compatible server forks such as Leaf**, with supp
 
 ### Auction menu
 
-![image-png-5.avif](https://user73262.na.imgto.link/public/20261212/8a1d73f4274c3661bcd41cfd-image-png-5.avif)
+![image-png-7.avif](https://user73262.na.imgto.link/public/20261212/7dde626491a61869e2d4d7ca-image-png-7.avif)
 
 *Main auction menu — browse listings and use the navigation controls.*
 

@@ -1,4 +1,4 @@
-package dev.NoCoPa.cAuctionHouse;
+package dev.NoCoPa.cAuctionHouse;a
 
 import dev.NoCoPa.cAuctionHouse.text.Ph;
 import dev.NoCoPa.cAuctionHouse.text.Text;

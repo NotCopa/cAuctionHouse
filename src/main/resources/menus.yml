@@ -1,0 +1,467 @@
+# cAuctionHouse 1.0.2 menus
+# Theme color: <#00c3ff>. Sprites: <sprite:items:item/gold_ingot> (items atlas) or <sprite:blocks:block/stone>.
+# Old style tags such as <sprite:item/paper> are repaired automatically. PlaceholderAPI (%player_name%) works anywhere.
+# Set a holder/accent material to AIR to leave the slots empty.
+
+menus-version: 2
+
+sorts:
+  DATE_DOWN:
+    name: "Date Down"
+    summary: "Most Recent"
+  DATE_UP:
+    name: "Date Up"
+    summary: "Oldest First"
+  PRICE_DOWN:
+    name: "Price Down"
+    summary: "Highest Price"
+  PRICE_UP:
+    name: "Price Up"
+    summary: "Lowest Price"
+
+filters:
+  ALL: "All Items"
+  FOOD: "Food"
+  ARMOR: "Armor"
+  TOOLS: "Tools"
+  BLOCKS: "Blocks"
+  MISC: "Misc"
+
+reasons:
+  EXPIRED: "<#ffc857>Expired"
+  CANCELLED: "<#8aa0ad>Taken back"
+  REMOVED: "<#ff5c6c>Removed by staff"
+  OFFER_PURCHASE: "<#3ddc97>Bought through an offer"
+
+listing:
+  contents-line: "<icon> <#dbe7ee><name> <#8aa0ad>x<amount>"
+  contents-more: "<#8aa0ad>and <count> more..."
+  lore:
+    info:
+      - ""
+      - "<#00c3ff>Information"
+      - "<sprite:items:item/name_tag> <#ff7a8a>Seller: <#dbe7ee><seller>"
+      - "<sprite:items:item/gold_ingot> <#3ddc97>Price: <#3ddc97><price>"
+      - "<sprite:items:item/paper> <#7ad9ff>Listed: <#dbe7ee><date>"
+      - "<sprite:items:item/clock_00> <#ffc857>Placed: <#dbe7ee><hours> hours ago"
+      - "<sprite:items:item/clock_00> <#ffc857>Expiration: <#dbe7ee><expires>"
+      - "<sprite:items:item/writable_book> <#c4a7ff>Offers: <#dbe7ee><offers>"
+    contents:
+      - ""
+      - "<#00c3ff>Contents"
+      - "<contents>"
+    footer:
+      - ""
+      - "<#ffc857>▶ <#dbe7ee>Click <#8aa0ad>to purchase item"
+      - "<#7ad9ff>Q <#8aa0ad>» Offer a price"
+    footer-own:
+      - ""
+      - "<#ff5c6c>This is your listing."
+      - "<#8aa0ad>Manage it from <#dbe7ee>/ah myitems<#8aa0ad>."
+    footer-container:
+      - "<#7ad9ff>Right Click <#8aa0ad>» View contents"
+    footer-admin:
+      - ""
+      - "<#ff5c6c>▶ <#dbe7ee>Click <#8aa0ad>to remove listing"
+      - "<#ffc857>Right Click <#8aa0ad>» Set price"
+    my-active:
+      - ""
+      - "<#ffc857>▶ <#dbe7ee>Click <#8aa0ad>to take it back"
+      - "<#7ad9ff>Right Click <#8aa0ad>» View offers"
+      - "<#ffc857>Q <#8aa0ad>» Change price"
+    returned-info:
+      - ""
+      - "<#00c3ff>Information"
+      - "<sprite:items:item/name_tag> <#ff7a8a>Status: <#dbe7ee><reason>"
+      - "<sprite:items:item/gold_ingot> <#3ddc97>Price: <#3ddc97><price>"
+      - "<sprite:items:item/paper> <#7ad9ff>Listed: <#dbe7ee><date>"
+    my-returned:
+      - ""
+      - "<#3ddc97>▶ <#dbe7ee>Click <#8aa0ad>to claim this item"
+
+main:
+  title: "<#00c3ff>Auction House <#52646f>» <#8aa0ad><page>/<pages>"
+  view-title: "<#00c3ff><seller> <#52646f>» <#8aa0ad><page>/<pages>"
+  search-title: "<#00c3ff>Search: <#dbe7ee><query> <#52646f>» <#8aa0ad><page>/<pages>"
+  admin-title: "<#ff5c6c>Auction Manager <#52646f>» <#8aa0ad><page>/<pages>"
+  rows: 6
+  holder:
+    material: GRAY_STAINED_GLASS_PANE
+    slots: ["0-9", "17-18", "26-27", "35-36", "44-45", "53"]
+  accent:
+    material: GRAY_STAINED_GLASS_PANE
+    slots: ["1-7"]
+  item-slots: ["10-16", "19-25", "28-34", "37-43"]
+  buttons:
+    back:
+      slot: 45
+      material: ARROW
+      name: "<#ff5c6c>Back"
+      lore:
+        - "<#8aa0ad>Go to page <#dbe7ee><page>"
+        - ""
+        - "<#ffc857>Click to go back"
+    next:
+      slot: 53
+      material: ARROW
+      name: "<#00c3ff>Next"
+      lore:
+        - "<#8aa0ad>More items on the next page"
+        - ""
+        - "<#ffc857>Click to continue"
+    info:
+      slot: 46
+      material: BOOK
+      name: "<#3ddc97>Information"
+      lore:
+        - "<#8aa0ad>Sell your unwanted or valuable"
+        - "<#8aa0ad>goods for any price you like."
+        - ""
+        - "<#3ddc97>Status"
+        - "<#dbe7ee>Selling: <#ffc857><selling><#8aa0ad>/<#ffc857><limit>"
+        - ""
+        - "<#00c3ff>Commands"
+        - "<#7ad9ff>/ah <#8aa0ad>▶ <#dbe7ee>Open the auction house"
+        - "<#7ad9ff>/ah myitems <#8aa0ad>▶ <#dbe7ee>View your auctions"
+        - "<#7ad9ff>/ah sell <price> [amount] <#8aa0ad>▶ <#dbe7ee>Sell item"
+        - "<#7ad9ff>/ah search [text] <#8aa0ad>▶ <#dbe7ee>Search for items"
+        - "<#7ad9ff>/ah view <player> <#8aa0ad>▶ <#dbe7ee>See a player's items"
+        - ""
+        - "<#ffc857>Click to open the guide"
+    search:
+      slot: 47
+      material: OAK_SIGN
+      name: "<#00c3ff>Search"
+      lore:
+        - "<#dbe7ee>Click to search"
+        - "<#8aa0ad>Right click to clear the search"
+    sort:
+      slot: 48
+      material: COMPARATOR
+      name: "<#00c3ff>Sort <#8aa0ad>(<sort>)"
+      option-selected: "<#00c3ff>▪ <name>"
+      option-unselected: "<#8aa0ad>▪ <name>"
+      lore:
+        - "<options>"
+        - ""
+        - "<#8aa0ad>Click for next, right click for previous"
+    close:
+      slot: 49
+      material: BARRIER
+      name: "<#ff5c6c>Close"
+      lore:
+        - "<#dbe7ee>Click to close the menu"
+    filter:
+      slot: 50
+      material: HOPPER
+      name: "<#00c3ff>Filter <#8aa0ad>(<filter>)"
+      option-selected: "<#00c3ff>▪ <name>"
+      option-unselected: "<#8aa0ad>▪ <name>"
+      lore:
+        - "<options>"
+        - ""
+        - "<#8aa0ad>Click for next, right click for previous"
+    my-items:
+      slot: 51
+      material: PLAYER_HEAD
+      skull: viewer
+      name: "<#00c3ff>Your Items"
+      lore:
+        - "<#dbe7ee>Click to view your listings"
+    refresh:
+      slot: 52
+      material: CLOCK
+      name: "<#00c3ff>Refresh"
+      lore:
+        - "<#dbe7ee>Click to refresh"
+
+confirm:
+  rows: 6
+  titles:
+    buy: "<#3ddc97>Confirm Purchase"
+    take-back: "<#ffc857>Take Item Back"
+    admin-remove: "<#ff5c6c>Remove Listing"
+    accept-offer: "<#3ddc97>Accept Offer"
+  holder:
+    material: GRAY_STAINED_GLASS_PANE
+    slots: ["0-9", "17-18", "26-27", "35-36", "44-53"]
+  accent:
+    material: GRAY_STAINED_GLASS_PANE
+    slots: ["13", "31"]
+  item-slot: 22
+  buttons:
+    cancel:
+      slot: 48
+      material: RED_CONCRETE
+      name: "<#ff5c6c>Cancel"
+      lore:
+        - "<#8aa0ad>Click to go back"
+    info:
+      slot: 49
+      material: PAPER
+      name: "<#00c3ff>Summary"
+      lore:
+        - "<#8aa0ad>Item: <#dbe7ee><item> <#8aa0ad>x<amount>"
+        - "<#8aa0ad>Price: <#3ddc97><price>"
+    confirm:
+      slot: 50
+      material: LIME_CONCRETE
+      name: "<#3ddc97>Confirm"
+      lore:
+        - "<#8aa0ad>Click to confirm"
+
+my-items:
+  title: "<#00c3ff>Your Items <#52646f>» <#8aa0ad><page>/<pages>"
+  rows: 6
+  holder:
+    material: GRAY_STAINED_GLASS_PANE
+    slots: ["0-9", "17-18", "26-27", "35-36", "44-53"]
+  accent:
+    material: GRAY_STAINED_GLASS_PANE
+    slots: ["1-7"]
+  item-slots: ["10-16", "19-25", "28-34", "37-43"]
+  buttons:
+    previous:
+      slot: 45
+      material: ARROW
+      name: "<#ff5c6c>Back"
+      lore:
+        - "<#ffc857>Click to go back"
+    next:
+      slot: 53
+      material: ARROW
+      name: "<#00c3ff>Next"
+      lore:
+        - "<#ffc857>Click to continue"
+    info:
+      slot: 48
+      material: BOOK
+      name: "<#3ddc97>Status"
+      lore:
+        - "<#dbe7ee>Selling: <#ffc857><selling><#8aa0ad>/<#ffc857><limit>"
+        - "<#dbe7ee>To claim: <#ffc857><returned>"
+        - "<#dbe7ee>Pending offers: <#ffc857><pending-offers>"
+    return:
+      slot: 49
+      material: NETHER_STAR
+      name: "<#00c3ff>Auction House"
+      lore:
+        - "<#dbe7ee>Click to return to the auction house"
+    close:
+      slot: 50
+      material: BARRIER
+      name: "<#ff5c6c>Close"
+      lore:
+        - "<#dbe7ee>Click to close the menu"
+
+offers:
+  title: "<#00c3ff>Offers <#52646f>» <#dbe7ee><item>"
+  rows: 6
+  holder:
+    material: GRAY_STAINED_GLASS_PANE
+    slots: ["0-9", "17-18", "26-27", "35-36", "44-53"]
+  accent:
+    material: GRAY_STAINED_GLASS_PANE
+    slots: ["3", "5"]
+  listing-slot: 4
+  item-slots: ["10-16", "19-25", "28-34", "37-43"]
+  offer-item:
+    material: PLAYER_HEAD
+    # a small head before the name, no bold
+    name: "<head:<head-id>> <#00c3ff><buyer>"
+    lore:
+      - ""
+      - "<sprite:items:item/gold_ingot> <#3ddc97>Offer: <#3ddc97><offer> <#8aa0ad>(<percent>%)"
+      - "<sprite:items:item/paper> <#7ad9ff>Sent: <#dbe7ee><offer-date>"
+      - ""
+      - "<#3ddc97>▶ <#dbe7ee>Click <#8aa0ad>to accept"
+      - "<#ff5c6c>▶ <#dbe7ee>Right Click <#8aa0ad>to deny"
+  buttons:
+    return:
+      slot: 49
+      material: ARROW
+      name: "<#ff5c6c>Back"
+      lore:
+        - "<#dbe7ee>Click to return to your items"
+
+contents:
+  title: "<#00c3ff>Contents <#52646f>» <#dbe7ee><item>"
+  rows: 5
+  holder:
+    material: GRAY_STAINED_GLASS_PANE
+    slots: ["0-8", "36-44"]
+  item-slots: ["9-35"]
+  buttons:
+    return:
+      slot: 40
+      material: ARROW
+      name: "<#ff5c6c>Back"
+      lore:
+        - "<#dbe7ee>Click to return"
+
+help:
+  title: "<#00c3ff>Auction House Guide"
+  rows: 5
+  # AIR = no background item at all
+  holder:
+    material: AIR
+    slots: ["0-44"]
+  items:
+    sell:
+      slot: 10
+      material: EMERALD
+      name: "<#3ddc97>Selling items"
+      lore:
+        - "<#8aa0ad>Hold an item and run:"
+        - "<#dbe7ee>/ah sell <price> [amount]"
+        - ""
+        - "<#8aa0ad>Prices accept suffixes: <#dbe7ee>k, m, b"
+        - "<#8aa0ad>Allowed range: <#dbe7ee><min-price> <#8aa0ad>to <#dbe7ee><max-price>"
+        - "<#8aa0ad>Your limit: <#dbe7ee><limit> <#8aa0ad>listings"
+    buy:
+      slot: 11
+      material: GOLD_INGOT
+      name: "<#ffc857>Buying items"
+      lore:
+        - "<#ffc857>Click <#8aa0ad>a listing to buy it"
+        - "<#8aa0ad>A confirmation menu opens first"
+        - "<#8aa0ad>Sellers receive the price minus <#dbe7ee><tax>% <#8aa0ad>tax"
+    offer:
+      slot: 12
+      material: NAME_TAG
+      name: "<#c4a7ff>Price offers"
+      lore:
+        - "<#7ad9ff>Q <#8aa0ad>on a listing opens a dialog"
+        - "<#8aa0ad>Type your price and press <#3ddc97>Confirm"
+        - "<#8aa0ad>Minimum offer: <#dbe7ee><offer-min>% <#8aa0ad>of the price"
+        - "<#8aa0ad>The seller is told in chat, or when they join"
+    contents:
+      slot: 13
+      material: SHULKER_BOX
+      name: "<#7ad9ff>Containers"
+      lore:
+        - "<#8aa0ad>Shulker boxes and bundles list"
+        - "<#8aa0ad>their contents on the listing"
+        - "<#7ad9ff>Right click <#8aa0ad>to view everything inside"
+    search:
+      slot: 14
+      material: OAK_SIGN
+      name: "<#00c3ff>Searching"
+      lore:
+        - "<#8aa0ad>Use the search button or run:"
+        - "<#dbe7ee>/ah search <text>"
+        - "<#8aa0ad>Without text a dialog opens"
+    sortfilter:
+      slot: 15
+      material: HOPPER
+      name: "<#00c3ff>Sort and filter"
+      lore:
+        - "<#8aa0ad>Click to cycle forward"
+        - "<#8aa0ad>Right click to cycle backward"
+        - "<#8aa0ad>Sort by date or price, filter by type"
+    myitems:
+      slot: 16
+      material: CHEST
+      name: "<#00c3ff>Your items"
+      lore:
+        - "<#ffc857>Click <#8aa0ad>an active listing to take it back"
+        - "<#7ad9ff>Right click <#8aa0ad>to review offers"
+        - "<#ffc857>Q <#8aa0ad>to change the price"
+        - "<#3ddc97>Click <#8aa0ad>an expired item to claim it"
+      action: my-items
+    view:
+      slot: 21
+      material: SPYGLASS
+      name: "<#00c3ff>Player listings"
+      lore:
+        - "<#8aa0ad>See everything a player is selling:"
+        - "<#dbe7ee>/ah view <player>"
+    expiry:
+      slot: 22
+      material: CLOCK
+      name: "<#ffc857>Expiration"
+      lore:
+        - "<#8aa0ad>Listings last <#dbe7ee><duration> <#8aa0ad>hours"
+        - "<#8aa0ad>Expired items wait in your items menu"
+    back:
+      slot: 39
+      material: ARROW
+      name: "<#ff5c6c>Back"
+      lore:
+        - "<#dbe7ee>Click to open the auction house"
+      action: main
+    close:
+      slot: 41
+      material: BARRIER
+      name: "<#ff5c6c>Close"
+      lore:
+        - "<#dbe7ee>Click to close the menu"
+      action: close
+
+# /ahadmin sprites
+sprites:
+  title: "<#00c3ff>Sprites <#52646f>» <#dbe7ee><mode> <#52646f>» <#8aa0ad><page>/<pages>"
+  rows: 6
+  modes:
+    ITEMS: "Items atlas"
+    BLOCKS: "Blocks atlas"
+    MATERIALS: "Materials"
+  state-ok: "<#3ddc97>Loaded"
+  state-missing: "<#ff5c6c>No sprite found"
+  holder:
+    material: GRAY_STAINED_GLASS_PANE
+    slots: ["45-53"]
+  item-slots: ["0-44"]
+  entry:
+    material: PAPER
+    name: "<icon> <#00c3ff><label>"
+    lore:
+      - "<#8aa0ad>Atlas: <#dbe7ee><atlas>"
+      - "<#8aa0ad>Sprite: <#dbe7ee><path>"
+      - "<#8aa0ad>Status: <state>"
+      - ""
+      - "<#ffc857>▶ <#dbe7ee>Click <#8aa0ad>to copy the tag"
+  buttons:
+    previous:
+      slot: 45
+      material: ARROW
+      name: "<#ff5c6c>Back"
+      lore:
+        - "<#ffc857>Click to go back"
+    info:
+      slot: 47
+      material: BOOK
+      name: "<#3ddc97>Sprites"
+      lore:
+        - "<#8aa0ad>Showing: <#dbe7ee><mode>"
+        - "<#8aa0ad>Entries: <#dbe7ee><total>"
+        - "<#8aa0ad>Materials with a sprite: <#dbe7ee><resolved>"
+        - "<#8aa0ad>Item atlas: <#dbe7ee><atlas>"
+    mode:
+      slot: 48
+      material: COMPARATOR
+      name: "<#00c3ff>Mode <#8aa0ad>(<mode>)"
+      lore:
+        - "<#8aa0ad>Items atlas, blocks atlas or materials"
+        - ""
+        - "<#ffc857>Click to switch"
+    close:
+      slot: 49
+      material: BARRIER
+      name: "<#ff5c6c>Close"
+      lore:
+        - "<#dbe7ee>Click to close the menu"
+    search:
+      slot: 50
+      material: OAK_SIGN
+      name: "<#00c3ff>Search"
+      lore:
+        - "<#8aa0ad>Filter: <#dbe7ee><query>"
+        - "<#dbe7ee>Click to search"
+        - "<#8aa0ad>Right click to clear"
+    next:
+      slot: 53
+      material: ARROW
+      name: "<#00c3ff>Next"
+      lore:
+        - "<#ffc857>Click to continue"

@@ -1,0 +1,101 @@
+search:
+  title: "<#00c3ff>Search Auction House"
+  body:
+    - "<#8aa0ad>Type the name of the item you want to find."
+    - "<#52646f>Example: <#dbe7ee>ender, diamond, shulker"
+  label: "<#dbe7ee>Item name"
+  initial: ""
+  input-width: 250
+  max-length: 32
+  label-visible: true
+  button-width: 120
+  can-close-with-escape: true
+  lifetime-minutes: 5
+  confirm:
+    text: "<#3ddc97>Confirm"
+    tooltip: "<#8aa0ad>Search for this item"
+  cancel:
+    text: "<#ff5c6c>Cancel"
+    tooltip: "<#8aa0ad>Go back"
+
+sprite-search:
+  title: "<#00c3ff>Search Sprites"
+  body:
+    - "<#8aa0ad>Type part of a sprite or material name."
+    - "<#52646f>Example: <#dbe7ee>gold, banner, sword"
+  label: "<#dbe7ee>Name"
+  initial: ""
+  input-width: 250
+  max-length: 32
+  label-visible: true
+  button-width: 120
+  can-close-with-escape: true
+  lifetime-minutes: 5
+  confirm:
+    text: "<#3ddc97>Confirm"
+    tooltip: "<#8aa0ad>Filter the sprites"
+  cancel:
+    text: "<#ff5c6c>Cancel"
+    tooltip: "<#8aa0ad>Go back"
+
+offer:
+  title: "<#00c3ff>Offer a Price"
+  body:
+    - "<#dbe7ee><item> <#8aa0ad>x<amount>"
+    - "<#8aa0ad>Current price: <#3ddc97><price>"
+    - "<#8aa0ad>Minimum offer: <#dbe7ee><offer-min>% <#8aa0ad>of the price"
+  label: "<#dbe7ee>Your offer"
+  initial: ""
+  input-width: 250
+  max-length: 20
+  label-visible: true
+  button-width: 120
+  can-close-with-escape: true
+  lifetime-minutes: 5
+  confirm:
+    text: "<#3ddc97>Confirm"
+    tooltip: "<#8aa0ad>Send your offer to the seller"
+  cancel:
+    text: "<#ff5c6c>Cancel"
+    tooltip: "<#8aa0ad>Go back"
+
+price-change:
+  title: "<#00c3ff>Change Price"
+  body:
+    - "<#dbe7ee><item> <#8aa0ad>x<amount>"
+    - "<#8aa0ad>Current price: <#3ddc97><price>"
+    - "<#8aa0ad>Price limits: <#dbe7ee><min-price> <#8aa0ad>to <#dbe7ee><max-price>"
+  label: "<#dbe7ee>New price"
+  initial: ""
+  input-width: 250
+  max-length: 20
+  label-visible: true
+  button-width: 120
+  can-close-with-escape: true
+  lifetime-minutes: 5
+  confirm:
+    text: "<#3ddc97>Confirm"
+    tooltip: "<#8aa0ad>Apply the new price"
+  cancel:
+    text: "<#ff5c6c>Cancel"
+    tooltip: "<#8aa0ad>Go back"
+
+admin-price:
+  title: "<#ff5c6c>Set Price (Admin)"
+  body:
+    - "<#dbe7ee><item> <#8aa0ad>x<amount> <#52646f>- <#8aa0ad>Seller <#dbe7ee><seller>"
+    - "<#8aa0ad>Current price: <#3ddc97><price>"
+  label: "<#dbe7ee>New price"
+  initial: ""
+  input-width: 250
+  max-length: 20
+  label-visible: true
+  button-width: 120
+  can-close-with-escape: true
+  lifetime-minutes: 5
+  confirm:
+    text: "<#3ddc97>Confirm"
+    tooltip: ""
+  cancel:
+    text: "<#ff5c6c>Cancel"
+    tooltip: ""

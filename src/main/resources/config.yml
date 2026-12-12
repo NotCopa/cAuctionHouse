@@ -1,0 +1,90 @@
+config-version: 2
+
+auction:
+  duration-hours: 168
+  default-max-listings: 10
+  min-price: 1.0
+  max-price: 1000000000000.0
+  tax-percent: 5.0
+  allow-buy-own: false
+  admin-return-removed-items: true
+  blacklist:
+    materials:
+      - BEDROCK
+      - BARRIER
+      - COMMAND_BLOCK
+      - CHAIN_COMMAND_BLOCK
+      - REPEATING_COMMAND_BLOCK
+      - STRUCTURE_BLOCK
+      - STRUCTURE_VOID
+      - JIGSAW
+      - DEBUG_STICK
+      - LIGHT
+      - SPAWNER
+    name-contains: []
+    lore-contains: []
+
+offers:
+  enabled: true
+  min-percent: 30.0
+  max-per-listing: 20
+  clear-on-price-change: true
+
+sprite:
+  enabled: true
+  # auto = "items" on 1.21.11 and newer, "blocks" on older servers
+  item-atlas: auto
+  # material key: "atlas:path". Use /ahadmin sprites to see every sprite.
+  overrides: {}
+
+date:
+  calendar: JALALI
+  timezone: "Asia/Tehran"
+  format: "{yyyy}/{MM}/{dd} {HH}:{mm}"
+
+duration:
+  format: "{d}d {h}h {m}m {s}s"
+  expired: "Expired"
+
+price:
+  pattern: "#,##0.##"
+  prefix: "$"
+  suffix: ""
+
+contents:
+  max-lines: 8
+  hide-native-tooltip: true
+
+search:
+  mode: WORD_START
+  match-lore: false
+
+logging:
+  enabled: true
+  file: "logs/auction.yml"
+  date-format: "{yyyy}/{MM}/{dd} {HH}:{mm}:{ss}"
+
+storage:
+  autosave-seconds: 30
+
+tasks:
+  expire-check-seconds: 30
+  join-notice-delay-ticks: 40
+
+sounds:
+  click:
+    name: "ui.button.click"
+    volume: 0.8
+    pitch: 1.2
+  success:
+    name: "entity.experience_orb.pickup"
+    volume: 0.8
+    pitch: 1.0
+  error:
+    name: "entity.villager.no"
+    volume: 0.8
+    pitch: 1.0
+  notify:
+    name: "block.note_block.pling"
+    volume: 0.8
+    pitch: 1.5

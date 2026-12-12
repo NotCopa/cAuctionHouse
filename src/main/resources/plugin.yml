@@ -1,0 +1,40 @@
+name: cAuctionHouse
+version: '${project.version}'
+main: dev.NoCoPa.cAuctionHouse.CAuctionHouse
+api-version: '1.21.8'
+author: NoCoPa
+description: Complete auction house with menus, dialogs, offers, sprites, PlaceholderAPI and Vault economy
+depend: [Vault]
+softdepend: [PlaceholderAPI]
+load: POSTWORLD
+
+commands:
+  ah:
+    description: Open the auction house
+    usage: /ah [sell|search|view|help|myitems]
+    aliases: [auctionhouse, auction]
+  cauctionhouse:
+    description: Auction house administration
+    usage: /ahadmin help
+    aliases: [cah, ahadmin]
+    permission: cauctionhouse.admin
+
+permissions:
+  cauctionhouse.use:
+    description: Use the auction house
+    default: true
+  cauctionhouse.sell:
+    description: List items for sale
+    default: true
+  cauctionhouse.offer:
+    description: Offer prices on listings
+    default: true
+  cauctionhouse.view:
+    description: See the listings of a player with /ah view
+    default: true
+  cauctionhouse.limit.unlimited:
+    description: No listing limit
+    default: op
+  cauctionhouse.admin:
+    description: Administrate the auction house (includes /ahadmin sprites)
+    default: op

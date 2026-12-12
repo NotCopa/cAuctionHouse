@@ -1,6 +1,6 @@
 ![neon-pixel-cauctionhouse-banner.png](https://user73262.na.imgto.link/public/20261212/fa9a812e6e367ed1e36e03c1-neon-pixel-cauctionhouse-banner.png)
 
-cAuctionHouse
+# cAuctionHouse
 
 **A complete, fast and polished auction house for Minecraft servers.**
 

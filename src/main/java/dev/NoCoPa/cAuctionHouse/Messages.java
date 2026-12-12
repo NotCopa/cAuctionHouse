@@ -13,10 +13,6 @@ import org.bukkit.entity.Player;
 import java.util.List;
 import java.util.Locale;
 
-/**
- * Every message is a string or a list in messages.yml. A line can start with a type:
- * [chat] (default), [actionbar], [title] (title || subtitle) or [none] to silence it.
- */
 public final class Messages {
 
     private final CAuctionHouse plugin;

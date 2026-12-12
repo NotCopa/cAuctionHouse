@@ -232,8 +232,5 @@ After editing configuration files, run `/ahadmin reload` to apply the changes.
 
 ## Credits
 
-**Made with care for the Minecraft community.**
 
 Created by **NoCoPa**.
-
-*cAuctionHouse v1.0.2 · Paper 1.21.8 – 26.3*
